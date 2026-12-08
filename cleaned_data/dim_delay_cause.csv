@@ -1,0 +1,6 @@
+cause_key,cause_code,cause_name,cause_group
+1,carrier,Air Carrier,Airline-controlled
+2,weather,Extreme Weather,External
+3,nas,Air Traffic System (NAS),System / airport
+4,security,Security,External
+5,late_aircraft,Late-Arriving Aircraft,Knock-on from earlier flight

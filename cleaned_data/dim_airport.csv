@@ -1,0 +1,392 @@
+airport_key,airport_code,airport_name,city,state,region,size_tier,latitude,longitude,elevation_ft
+1,ABE,Lehigh Valley International,Allentown/Bethlehem/Easton,PA,Northeast,Small,40.651773,-75.442797,393.0
+2,ABI,Abilene Regional,Abilene,TX,South,Small,32.4113006592,-99.6819000244,1791.0
+3,ABQ,Albuquerque International Sunport,Albuquerque,NM,West,Medium,35.039976,-106.608925,5355.0
+4,ABR,Aberdeen Regional,Aberdeen,SD,Midwest,Small,45.449100494384766,-98.42179870605467,1302.0
+5,ABY,Southwest Georgia Regional,Albany,GA,South,Small,31.532946,-84.196215,197.0
+6,ACK,Nantucket Memorial,Nantucket,MA,Northeast,Small,41.25310135,-70.06020355,47.0
+7,ACT,Waco Regional,Waco,TX,South,Small,31.611299514770508,-97.23049926757812,516.0
+8,ACV,California Redwood Coast Humboldt County,Arcata/Eureka,CA,West,Small,40.978101,-124.109,221.0
+9,ACY,Atlantic City International,Atlantic City,NJ,Northeast,Small,39.456201,-74.577511,75.0
+10,ADK,Adak,Adak Island,AK,West,Small,51.883564,-176.642783,18.0
+11,ADQ,Kodiak Airport,Kodiak,AK,West,Small,57.75,-152.4940033,78.0
+12,AEX,Alexandria International,Alexandria,LA,South,Small,31.325828,-92.546702,89.0
+13,AGS,Augusta Regional at Bush Field,Augusta,GA,South,Small,33.3699,-81.9645,144.0
+14,AKN,King Salmon Airport,King Salmon,AK,West,Small,58.677845,-156.651965,73.0
+15,ALB,Albany International,Albany,NY,Northeast,Medium,42.748299,-73.801697,285.0
+16,ALO,Waterloo Regional,Waterloo,IA,Midwest,Small,42.55709838867188,-92.40029907226562,873.0
+17,ALS,San Luis Valley Regional/Bergman Field,Alamosa,CO,West,Small,37.434898,-105.866997,7539.0
+18,ALW,Walla Walla Regional,Walla Walla,WA,West,Small,46.09489822,-118.288002,1194.0
+19,AMA,Rick Husband Amarillo International,Amarillo,TX,South,Small,35.217857,-101.706444,3607.0
+20,ANC,Ted Stevens Anchorage International,Anchorage,AK,West,Medium,61.179004,-149.992561,152.0
+21,APN,Alpena County Regional,Alpena,MI,Midwest,Small,45.0780983,-83.56030273,690.0
+22,ART,Watertown International,Watertown,NY,Northeast,Small,43.991901,-76.021698,325.0
+23,ASE,Aspen Pitkin County Sardy Field,Aspen,CO,West,Small,39.223202,-106.869003,7820.0
+24,ATL,Hartsfield-Jackson Atlanta International,Atlanta,GA,South,Large,33.6367,-84.428101,1026.0
+25,ATW,Appleton International,Appleton,WI,Midwest,Small,44.258515,-88.519,918.0
+26,ATY,Watertown Regional,Watertown,SD,Midwest,Small,44.91400146,-97.15470123,1749.0
+27,AUS,Austin - Bergstrom International,Austin,TX,South,Large,30.197535,-97.662015,542.0
+28,AVL,Asheville Regional,Asheville,NC,South,Small,35.435488,-82.541853,2165.0
+29,AVP,Wilkes Barre Scranton International,Scranton/Wilkes-Barre,PA,Northeast,Small,41.337064,-75.724232,962.0
+30,AZA,Phoenix - Mesa Gateway,Phoenix,AZ,West,Small,33.3078,-111.654999,1382.0
+31,AZO,Kalamazoo/Battle Creek International,Kalamazoo,MI,Midwest,Small,42.232105,-85.549637,874.0
+32,BDL,Bradley International,Hartford,CT,Northeast,Medium,41.938555,-72.688016,173.0
+33,BET,Bethel Airport,Bethel,AK,West,Small,60.77980042,-161.8379974,126.0
+34,BFF,Western Neb. Regional/William B. Heilig Field,Scottsbluff,NE,Midwest,Small,41.87400055,-103.5960007,3967.0
+35,BFL,Meadows Field,Bakersfield,CA,West,Small,35.433601,-119.056999,510.0
+36,BFM,Mobile Downtown,Mobile,AL,South,Small,30.626800537100003,-88.06809997559999,26.0
+37,BGM,Greater Binghamton/Edwin A. Link Field,Binghamton,NY,Northeast,Small,42.20869827,-75.97979736,1636.0
+38,BGR,Bangor International,Bangor,ME,Northeast,Small,44.806364,-68.826668,192.0
+39,BHM,Birmingham-Shuttlesworth International,Birmingham,AL,South,Medium,33.562877,-86.750712,650.0
+40,BIH,Bishop Airport,Bishop,CA,West,Small,37.3731,-118.363998,4124.0
+41,BIL,Billings Logan International,Billings,MT,West,Small,45.808932,-108.541242,3652.0
+42,BIS,Bismarck Municipal,Bismarck/Mandan,ND,Midwest,Small,46.772734,-100.746874,1661.0
+43,BJI,Bemidji Regional,Bemidji,MN,Midwest,Small,47.50939941,-94.93370056,1391.0
+44,BKG,Branson Airport,Branson,MO,Midwest,Small,36.532082,-93.200544,1302.0
+45,BLI,Bellingham International,Bellingham,WA,West,Small,48.79280090332031,-122.53800201416016,170.0
+46,BLV,Scott AFB MidAmerica St Louis,Belleville,IL,Midwest,Small,38.5452,-89.835197,459.0
+47,BMI,Central Il Regional Airport at Bloomington,Bloomington/Normal,IL,Midwest,Small,40.4771,-88.915901,871.0
+48,BNA,Nashville International,Nashville,TN,South,Large,36.1245,-86.6782,599.0
+49,BOI,Boise Air Terminal,Boise,ID,West,Medium,43.5644,-116.223,2871.0
+50,BOS,Logan International,Boston,MA,Northeast,Large,42.36197,-71.0079,20.0
+51,BPT,Jack Brooks Regional,Beaumont/Port Arthur,TX,South,Small,29.9508,-94.020699,15.0
+52,BQK,Brunswick Golden Isles,Brunswick,GA,South,Small,31.258801,-81.466499,26.0
+53,BQN,Rafael Hernandez,Aguadilla,PR,Territories,Small,18.4949,-67.129402,237.0
+54,BRD,Brainerd Lakes Regional,Brainerd,MN,Midwest,Small,46.402861,-94.129727,1232.0
+55,BRO,Brownsville South Padre Island International,Brownsville,TX,South,Small,25.907238,-97.425235,22.0
+56,BRW,Wiley Post/Will Rogers Memorial,Barrow,AK,West,Small,71.285402,-156.766008,44.0
+57,BTM,Bert Mooney,Butte,MT,West,Small,45.95479965209961,-112.49700164794922,5550.0
+58,BTR,Baton Rouge Metropolitan/Ryan Field,Baton Rouge,LA,South,Small,30.533199,-91.149597,70.0
+59,BTV,Burlington International,Burlington,VT,Northeast,Small,44.471901,-73.153297,335.0
+60,BUF,Buffalo Niagara International,Buffalo,NY,Northeast,Medium,42.940498,-78.732201,728.0
+61,BUR,Bob Hope,Burbank,CA,West,Medium,34.202834,-118.35805,778.0
+62,BWI,Baltimore/Washington International Thurgood Marshall,Baltimore,MD,South,Large,39.1754,-76.668297,146.0
+63,BZN,Bozeman Yellowstone International,Bozeman,MT,West,Small,45.778853,-111.153711,4473.0
+64,CAE,Columbia Metropolitan,Columbia,SC,South,Small,33.938172,-81.123022,236.0
+65,CAK,Akron-Canton Regional,Akron,OH,Midwest,Small,40.91609954833984,-81.44219970703125,1228.0
+66,CDB,Cold Bay Airport,Cold Bay,AK,West,Small,55.207871,-162.725029,96.0
+67,CDC,Cedar City Regional,Cedar City,UT,West,Small,37.70100021362305,-113.0989990234375,5622.0
+68,CDV,Merle K Mudhole Smith,Cordova,AK,West,Small,60.491798,-145.477997,54.0
+69,CEC,Jack McNamara Field,Crescent City,CA,West,Small,41.778929,-124.236403,61.0
+70,CGI,Cape Girardeau Regional,Cape Girardeau,MO,Midwest,Small,37.2253,-89.570801,342.0
+71,CHA,Lovell Field,Chattanooga,TN,South,Small,35.035301,-85.203796,683.0
+72,CHO,Charlottesville Albemarle,Charlottesville,VA,South,Small,38.13859939575195,-78.4529037475586,639.0
+73,CHS,Charleston AFB/International,Charleston,SC,South,Medium,32.896159,-80.038151,46.0
+74,CIC,Chico Municipal,Chico,CA,West,Small,39.795595,-121.857716,240.0
+75,CID,The Eastern Iowa,Cedar Rapids/Iowa City,IA,Midwest,Small,41.884701,-91.7108,869.0
+76,CIU,Chippewa County International,Sault Ste. Marie,MI,Midwest,Small,46.242038,-84.462082,800.0
+77,CKB,North Central West Virginia,Clarksburg/Fairmont,WV,South,Small,39.2966,-80.228104,1217.0
+78,CLD,McClellan-Palomar,Carlsbad,CA,West,Small,33.1283,-117.279999,331.0
+79,CLE,Cleveland-Hopkins International,Cleveland,OH,Midwest,Medium,41.411701,-81.8498,791.0
+80,CLL,Easterwood Field,College Station/Bryan,TX,South,Small,30.5886,-96.3638,320.0
+81,CLT,Charlotte Douglas International,Charlotte,NC,South,Large,35.2140007019043,-80.94309997558594,748.0
+82,CMH,John Glenn Columbus International,Columbus,OH,Midwest,Medium,39.998001,-82.891899,815.0
+83,CMI,University of Illinois/Willard,Champaign/Urbana,IL,Midwest,Small,40.039819,-88.276249,755.0
+84,CMX,Houghton County Memorial,Hancock/Houghton,MI,Midwest,Small,47.168399810791016,-88.48909759521484,1095.0
+85,CNY,Canyonlands Regional,Moab,UT,West,Small,38.755001,-109.754997,4557.0
+86,COD,Yellowstone Regional,Cody,WY,West,Small,44.520199,-109.024002,5102.0
+87,COS,City of Colorado Springs Municipal,Colorado Springs,CO,West,Medium,38.805801,-104.700996,6187.0
+88,COU,Columbia Regional,Columbia,MO,Midwest,Small,38.8181,-92.219597,889.0
+89,CPR,Casper/Natrona County International,Casper,WY,West,Small,42.907381,-106.461609,5350.0
+90,CRP,Corpus Christi International,Corpus Christi,TX,South,Small,27.770399,-97.501198,44.0
+91,CRW,West Virginia International Yeager,Charleston/Dunbar,WV,South,Small,38.3731,-81.593201,981.0
+92,CSG,Columbus Airport,Columbus,GA,South,Small,32.516415,-84.939602,397.0
+93,CVG,Cincinnati/Northern Kentucky International,Cincinnati,OH,Midwest,Medium,39.048801,-84.667801,896.0
+94,CWA,Central Wisconsin,Mosinee,WI,Midwest,Small,44.777448,-89.670238,1277.0
+95,CYS,Cheyenne Regional/Jerry Olson Field,Cheyenne,WY,West,Small,41.155701,-104.811997,6159.0
+96,DAB,Daytona Beach International,Daytona Beach,FL,South,Small,29.18255,-81.059464,34.0
+97,DAL,Dallas Love Field,Dallas,TX,South,Large,32.844776,-96.847653,487.0
+98,DAY,James M Cox/Dayton International,Dayton,OH,Midwest,Medium,39.902401,-84.219398,1009.0
+99,DBQ,Dubuque Regional,Dubuque,IA,Midwest,Small,42.402,-90.709503,1077.0
+100,DCA,Ronald Reagan Washington National,Washington,DC,South,Large,38.8521,-77.037697,15.0
+101,DDC,Dodge City Regional,Dodge City,KS,Midwest,Small,37.76340103149414,-99.9655990600586,2594.0
+102,DEC,Decatur Airport,Decatur,IL,Midwest,Small,39.834598541259766,-88.8656997680664,682.0
+103,DEN,Denver International,Denver,CO,West,Large,39.860027,-104.673792,5431.0
+104,DFW,Dallas/Fort Worth International,Dallas/Fort Worth,TX,South,Large,32.896801,-97.038002,607.0
+105,DHN,Dothan Regional,Dothan,AL,South,Small,31.3213005065918,-85.44960021972656,401.0
+106,DIK,Dickinson - Theodore Roosevelt Regional,Dickinson,ND,Midwest,Small,46.797533,-102.801905,2592.0
+107,DLG,Dillingham Airport,Dillingham,AK,West,Small,59.04470062,-158.5050049,81.0
+108,DLH,Duluth International,Duluth,MN,Midwest,Small,46.841873,-92.198746,1428.0
+109,DRO,Durango La Plata County,Durango,CO,West,Small,37.151501,-107.753998,6685.0
+110,DRT,Del Rio International,Del Rio,TX,South,Small,29.3742008209,-100.927001953,1002.0
+111,DSM,Des Moines International,Des Moines,IA,Midwest,Medium,41.534027,-93.656719,958.0
+112,DTW,Detroit Metro Wayne County,Detroit,MI,Midwest,Large,42.21377,-83.353786,645.0
+113,DVL,Devils Lake Regional,Devils Lake,ND,Midwest,Small,48.115454,-98.908796,1456.0
+114,EAR,Kearney Regional,Kearney,NE,Midwest,Small,40.727001,-99.006798,2131.0
+115,EAT,Pangborn Memorial,Wenatchee,WA,West,Small,47.398899,-120.207001,1249.0
+116,EAU,Chippewa Valley Regional,Eau Claire,WI,Midwest,Small,44.86579895019531,-91.48429870605467,913.0
+117,ECP,Northwest Florida Beaches International,Panama City,FL,South,Small,30.357106,-85.795414,69.0
+118,EGE,Eagle County Regional,Eagle,CO,West,Small,39.64260101,-106.9179993,6548.0
+119,EKO,Elko Regional,Elko,NV,West,Small,40.82490158081055,-115.79199981689452,5140.0
+120,ELM,Elmira/Corning Regional,Elmira/Corning,NY,Northeast,Small,42.1599006652832,-76.8916015625,954.0
+121,ELP,El Paso International,El Paso,TX,South,Medium,31.809908,-106.375607,3959.0
+122,ERI,Erie International/Tom Ridge Field,Erie,PA,Northeast,Small,42.083127,-80.173867,732.0
+123,ESC,Delta County,Escanaba,MI,Midwest,Small,45.723199,-87.088623,609.0
+124,EUG,Mahlon Sweet Field,Eugene,OR,West,Small,44.124599,-123.211998,374.0
+125,EVV,Evansville Regional,Evansville,IN,Midwest,Small,38.0369987488,-87.5324020386,418.0
+126,EWN,Coastal Carolina Regional,New Bern/Morehead/Beaufort,NC,South,Small,35.0730018616,-77.04290008539999,18.0
+127,EWR,Newark Liberty International,Newark,NJ,Northeast,Large,40.6894,-74.170545,18.0
+128,EYW,Key West International,Key West,FL,South,Small,24.556119,-81.759579,3.0
+129,FAI,Fairbanks International,Fairbanks,AK,West,Small,64.815102,-147.856003,439.0
+130,FAR,Hector International,Fargo,ND,Midwest,Small,46.9207,-96.815804,902.0
+131,FAT,Fresno Yosemite International,Fresno,CA,West,Medium,36.775767,-119.718018,336.0
+132,FAY,Fayetteville Regional/Grannis Field,Fayetteville,NC,South,Small,34.991199,-78.880302,189.0
+133,FCA,Glacier Park International,Kalispell,MT,West,Small,48.310501,-114.255997,2977.0
+134,FLG,Flagstaff Pulliam,Flagstaff,AZ,West,Small,35.139757,-111.669826,7014.0
+135,FLL,Fort Lauderdale-Hollywood International,Fort Lauderdale,FL,South,Large,26.072599,-80.152702,9.0
+136,FLO,Florence Regional,Florence,SC,South,Small,34.18539810180664,-79.7238998413086,146.0
+137,FNL,Northern Colorado Regional,Fort Collins/Loveland,CO,West,Small,40.44969,-105.011272,5016.0
+138,FNT,Bishop International,Flint,MI,Midwest,Small,42.969294,-83.743355,782.0
+139,FOD,Fort Dodge Regional,Fort Dodge,IA,Midwest,Small,42.552624,-94.191237,1156.0
+140,FOE,Topeka Regional,Topeka,KS,Midwest,Small,38.950901,-95.663597,1078.0
+141,FSD,Joe Foss Field,Sioux Falls,SD,Midwest,Small,43.585463,-96.741152,1429.0
+142,FSM,Fort Smith Regional,Fort Smith,AR,South,Small,35.336601,-94.367401,469.0
+143,FWA,Fort Wayne International,Fort Wayne,IN,Midwest,Small,40.978896,-85.194465,814.0
+144,GCC,Northeast Wyoming Regional,Gillette,WY,West,Small,44.3489,-105.539001,4365.0
+145,GCK,Garden City Regional,Garden City,KS,Midwest,Small,37.9275016785,-100.723999023,2891.0
+146,GEG,Spokane International,Spokane,WA,West,Medium,47.6199,-117.533997,2376.0
+147,GFK,Grand Forks International,Grand Forks,ND,Midwest,Small,47.949299,-97.176102,845.0
+148,GGG,East Texas Regional,Longview,TX,South,Small,32.38399887084961,-94.71150207519533,365.0
+149,GJT,Grand Junction Regional,Grand Junction,CO,West,Small,39.126663,-108.529387,4858.0
+150,GNV,Gainesville Regional,Gainesville,FL,South,Small,29.6900997162,-82.2717971802,152.0
+151,GPT,Gulfport-Biloxi International,Gulfport/Biloxi,MS,South,Small,30.405582,-89.069836,28.0
+152,GRB,Green Bay Austin Straubel International,Green Bay,WI,Midwest,Small,44.483459,-88.130805,695.0
+153,GRI,Central Nebraska Regional,Grand Island,NE,Midwest,Small,40.96749877929688,-98.30960083007812,1847.0
+154,GRK,Robert Gray AAF,Killeen,TX,South,Small,31.0672,-97.828903,1015.0
+155,GRR,Gerald R. Ford International,Grand Rapids,MI,Midwest,Medium,42.880798,-85.522797,794.0
+156,GSO,Piedmont Triad International,Greensboro/High Point,NC,South,Medium,36.09937,-79.937262,925.0
+157,GSP,Greenville-Spartanburg International,Greer,SC,South,Medium,34.895699,-82.218903,964.0
+158,GST,Gustavus Airport,Gustavus,AK,West,Small,58.4253006,-135.7070007,35.0
+159,GTF,Great Falls International,Great Falls,MT,West,Small,47.481998,-111.371002,3680.0
+160,GTR,Golden Triangle Regional,Columbus,MS,South,Small,33.450298,-88.5914,264.0
+161,GUC,Gunnison-Crested Butte Regional,Gunnison,CO,West,Small,38.534672,-106.934566,7680.0
+162,GUM,Guam International,Guam,TT,Territories,Small,13.485,144.797282,298.0
+163,HDN,Yampa Valley,Hayden,CO,West,Small,40.481201,-107.218002,6606.0
+164,HGR,Hagerstown Regional-Richard A. Henson Field,Hagerstown,MD,South,Small,39.708771,-77.728014,703.0
+165,HHH,Hilton Head Airport,Hilton Head,SC,South,Small,32.2244,-80.697502,19.0
+166,HIB,Range Regional,Hibbing,MN,Midwest,Small,47.384831,-92.836905,1354.0
+167,HLN,Helena Regional,Helena,MT,West,Small,46.6068,-111.983002,3877.0
+168,HNL,Daniel K Inouye International,Honolulu,HI,West,Medium,21.318387,-157.92567,13.0
+169,HOB,Lea County Regional,Hobbs,NM,West,Small,32.6875,-103.217003,3661.0
+170,HOU,William P Hobby,Houston,TX,South,Medium,29.645336,-95.276812,46.0
+171,HPN,Westchester County,White Plains,NY,Northeast,Medium,41.06700134277344,-73.70760345458984,439.0
+172,HRL,Valley International,Harlingen/San Benito,TX,South,Small,26.228500366210938,-97.65440368652344,36.0
+173,HSV,Huntsville International-Carl T Jones Field,Huntsville,AL,South,Small,34.636244,-86.774378,629.0
+174,HTS,Tri-State/Milton J. Ferguson Field,Ashland,WV,South,Small,38.366699,-82.557999,828.0
+175,HVN,Tweed New Haven,New Haven,CT,Northeast,Small,41.262869,-72.887694,12.0
+176,HYA,Cape Cod Gateway,Hyannis,MA,Northeast,Small,41.6693,-70.280403,54.0
+177,HYS,Hays Regional,Hays,KS,Midwest,Small,38.844521,-99.273148,1999.0
+178,IAD,Washington Dulles International,Washington,DC,South,Medium,38.9445,-77.455803,312.0
+179,IAG,Niagara Falls International,Niagara Falls,NY,Northeast,Small,43.1073,-78.946198,589.0
+180,IAH,George Bush Intercontinental/Houston,Houston,TX,South,Large,29.9844,-95.3414,97.0
+181,ICT,Wichita Dwight D Eisenhower National,Wichita,KS,Midwest,Medium,37.650314,-97.428583,1333.0
+182,IDA,Idaho Falls Regional,Idaho Falls,ID,West,Small,43.514599,-112.070999,4744.0
+183,IFP,Laughlin/Bullhead International,Bullhead City,AZ,West,Small,35.154726,-114.559322,701.0
+184,ILG,New Castle,Wilmington,DE,South,Small,39.678699,-75.606499,80.0
+185,ILM,Wilmington International,Wilmington,NC,South,Small,34.272345,-77.905117,32.0
+186,IMT,Ford,Iron Mountain/Kingsfd,MI,Midwest,Small,45.81911,-88.114557,1182.0
+187,IND,Indianapolis International,Indianapolis,IN,Midwest,Medium,39.7173,-86.294403,797.0
+188,INL,Falls International Einarson Field,International Falls,MN,Midwest,Small,48.566200256347656,-93.4030990600586,1185.0
+189,IPT,Williamsport Regional,Williamsport,PA,Northeast,Small,41.242126,-76.92245,529.0
+190,ISN,Sloulin Field International,Williston,ND,Midwest,Small,,,
+191,ISP,Long Island MacArthur,Islip,NY,Northeast,Small,40.796324,-73.101703,99.0
+192,ITH,Ithaca Tompkins International,Ithaca/Cortland,NY,Northeast,Small,42.49100112915039,-76.4583969116211,1099.0
+193,ITO,Hilo International,Hilo,HI,West,Small,19.72135,-155.045428,38.0
+194,IYK,Inyokern Airport,Inyokern,CA,West,Small,35.65879822,-117.8300018,2457.0
+195,JAC,Jackson Hole,Jackson,WY,West,Small,43.6073,-110.737999,6451.0
+196,JAN,Jackson Medgar Wiley Evers International,Jackson/Vicksburg,MS,South,Small,32.311199,-90.075897,346.0
+197,JAX,Jacksonville International,Jacksonville,FL,South,Medium,30.492469,-81.687813,30.0
+198,JFK,John F. Kennedy International,New York,NY,Northeast,Large,40.639447,-73.779317,13.0
+199,JLN,Joplin Regional,Joplin,MO,Midwest,Small,37.151798,-94.498299,981.0
+200,JMS,Jamestown Regional,Jamestown,ND,Midwest,Small,46.92969894,-98.67819977,1500.0
+201,JNU,Juneau International,Juneau,AK,West,Small,58.354935,-134.574416,21.0
+202,JST,John Murtha Johnstown-Cambria County,Johnstown,PA,Northeast,Small,40.31610107421875,-78.83390045166016,2284.0
+203,KOA,Ellison Onizuka Kona International at Keahole,Kona,HI,West,Medium,19.738783,-156.045603,47.0
+204,KTN,Ketchikan International,Ketchikan,AK,West,Small,55.35559845,-131.7140045,89.0
+205,LAN,Capital Region International,Lansing,MI,Midwest,Small,42.777582,-84.585721,861.0
+206,LAR,Laramie Regional,Laramie,WY,West,Small,41.31209945678711,-105.6750030517578,7284.0
+207,LAS,Harry Reid International,Las Vegas,NV,West,Large,36.083361,-115.151817,2181.0
+208,LAW,Lawton-Fort Sill Regional,Lawton/Fort Sill,OK,South,Small,34.567699,-98.416603,1110.0
+209,LAX,Los Angeles International,Los Angeles,CA,West,Large,33.942501,-118.407997,125.0
+210,LBB,Lubbock Preston Smith International,Lubbock,TX,South,Small,33.663601,-101.822998,3282.0
+211,LBE,Arnold Palmer Regional,Latrobe,PA,Northeast,Small,40.275902,-79.4048,1199.0
+212,LBF,North Platte Regional Airport Lee Bird Field,North Platte,NE,Midwest,Small,41.12620163,-100.6839981,2777.0
+213,LBL,Liberal Mid-America Regional,Liberal,KS,Midwest,Small,37.0442009,-100.9599991,2885.0
+214,LCH,Lake Charles Regional,Lake Charles,LA,South,Small,30.126100540161133,-93.22329711914062,15.0
+215,LCK,Rickenbacker International,Columbus,OH,Midwest,Small,39.813801,-82.927803,744.0
+216,LEX,Blue Grass,Lexington,KY,South,Small,38.035066,-84.606738,979.0
+217,LFT,Lafayette Regional Paul Fournet Field,Lafayette,LA,South,Small,30.205299,-91.987602,42.0
+218,LGA,LaGuardia,New York,NY,Northeast,Large,40.777199,-73.872597,21.0
+219,LGB,Long Beach Airport,Long Beach,CA,West,Medium,33.816523,-118.149891,60.0
+220,LIH,Lihue Airport,Lihue,HI,West,Medium,21.974393,-159.337146,153.0
+221,LIT,Bill and Hillary Clinton Nat Adams Field,Little Rock,AR,South,Medium,34.729222,-92.223591,262.0
+222,LMT,Crater Lake Klamath Regional,Klamath Falls,OR,West,Small,42.156101,-121.733002,4095.0
+223,LNK,Lincoln Airport,Lincoln,NE,Midwest,Small,40.844882,-96.76178,1219.0
+224,LRD,Laredo International,Laredo,TX,South,Small,27.5438,-99.461601,508.0
+225,LSE,La Crosse Regional,La Crosse,WI,Midwest,Small,43.879002,-91.256699,655.0
+226,LWB,Greenbrier Valley,Lewisburg,WV,South,Small,37.857914,-80.400438,2302.0
+227,LWS,Lewiston Nez Perce County,Lewiston,ID,West,Small,46.3745002746582,-117.01499938964844,1442.0
+228,LYH,Lynchburg Regional/Preston Glenn Field,Lynchburg,VA,South,Small,37.326698,-79.200401,938.0
+229,MAF,Midland International Air and Space Port,Midland/Odessa,TX,South,Small,31.942499,-102.202003,2871.0
+230,MBS,MBS International,Saginaw/Bay City/Midland,MI,Midwest,Small,43.533181,-84.083104,668.0
+231,MCI,Kansas City International,Kansas City,MO,Midwest,Medium,39.301699,-94.713893,1026.0
+232,MCO,Orlando International,Orlando,FL,South,Large,28.429399490356445,-81.30899810791016,96.0
+233,MCW,Mason City Municipal,Mason City,IA,Midwest,Small,43.159801,-93.329716,1213.0
+234,MDT,Harrisburg International,Harrisburg,PA,Northeast,Small,40.192838,-76.762333,310.0
+235,MDW,Chicago Midway International,Chicago,IL,Midwest,Large,41.785999,-87.752403,620.0
+236,MEI,Key Field,Meridian,MS,South,Small,32.3326,-88.7519,297.0
+237,MEM,Memphis International,Memphis,TN,South,Medium,35.043845,-89.97634,341.0
+238,MFE,McAllen International,Mission/McAllen/Edinburg,TX,South,Small,26.176141,-98.237965,107.0
+239,MFR,Rogue Valley International - Medford,Medford,OR,West,Small,42.374199,-122.873001,1335.0
+240,MGM,Montgomery Regional,Montgomery,AL,South,Small,32.300598,-86.393997,221.0
+241,MHK,Manhattan Regional,Manhattan/Ft. Riley,KS,Midwest,Small,39.14099884033203,-96.6707992553711,1057.0
+242,MHT,Manchester Boston Regional,Manchester,NH,Northeast,Small,42.932598,-71.435699,266.0
+243,MIA,Miami International,Miami,FL,South,Large,25.796011,-80.289751,8.0
+244,MKE,General Mitchell International,Milwaukee,WI,Midwest,Medium,42.947201,-87.896599,723.0
+245,MKG,Muskegon County,Muskegon,MI,Midwest,Small,43.169498,-86.238197,629.0
+246,MLB,Melbourne Orlando International,Melbourne,FL,South,Small,28.102009,-80.641088,33.0
+247,MLI,Quad Cities International,Moline,IL,Midwest,Small,41.448502,-90.5075,590.0
+248,MLU,Monroe Regional,Monroe,LA,South,Small,32.510899,-92.037697,79.0
+249,MMH,Mammoth Lakes Airport,Mammoth Lakes,CA,West,Small,37.625381,-118.84306,7135.0
+250,MOB,Mobile Regional,Mobile,AL,South,Small,30.6912,-88.242798,219.0
+251,MOD,Modesto City-County-Harry Sham Field,Modesto,CA,West,Small,37.625801,-120.954002,97.0
+252,MOT,Minot International,Minot,ND,Midwest,Small,48.25801,-101.279123,1716.0
+253,MQT,Marquette Sawyer Regional,Marquette,MI,Midwest,Small,46.351498,-87.395884,1221.0
+254,MRY,Monterey Regional,Monterey,CA,West,Small,36.586777,-121.844183,257.0
+255,MSN,Dane County Regional-Truax Field,Madison,WI,Midwest,Medium,43.1399,-89.337502,887.0
+256,MSO,Missoula Montana,Missoula,MT,West,Small,46.915816,-114.091107,3206.0
+257,MSP,Minneapolis-St Paul International,Minneapolis,MN,Midwest,Large,44.880081,-93.221741,841.0
+258,MSY,Louis Armstrong New Orleans International,New Orleans,LA,South,Medium,29.993401,-90.264673,4.0
+259,MTJ,Montrose Regional,Montrose/Delta,CO,West,Small,38.5098,-107.893997,5759.0
+260,MVY,Martha's Vineyard Airport,Martha's Vineyard,MA,Northeast,Small,41.3931007385,-70.6143035889,67.0
+261,MYR,Myrtle Beach International,Myrtle Beach,SC,South,Medium,33.679699,-78.928299,25.0
+262,OAJ,Albert J Ellis,Jacksonville/Camp Lejeune,NC,South,Small,34.829201,-77.612099,94.0
+263,OAK,Metro Oakland International,Oakland,CA,West,Medium,37.720085,-122.221184,9.0
+264,OGD,Ogden-Hinckley,Ogden,UT,West,Small,41.195899963379,-112.0120010376,4473.0
+265,OGG,Kahului Airport,Kahului,HI,West,Medium,20.896263,-156.431837,54.0
+266,OGS,Ogdensburg International,Ogdensburg,NY,Northeast,Small,44.6819,-75.4655,297.0
+267,OKC,Will Rogers World,Oklahoma City,OK,South,Medium,35.393388,-97.598248,1295.0
+268,OMA,Eppley Airfield,Omaha,NE,Midwest,Medium,41.3032,-95.894096,984.0
+269,OME,Nome Airport,Nome,AK,West,Small,64.51219940185547,-165.44500732421875,37.0
+270,ONT,Ontario International,Ontario,CA,West,Medium,34.056,-117.600998,944.0
+271,ORD,Chicago O'Hare International,Chicago,IL,Midwest,Large,41.9786,-87.9048,680.0
+272,ORF,Norfolk International,Norfolk,VA,South,Medium,36.895341,-76.201,26.0
+273,ORH,Worcester Regional,Worcester,MA,Northeast,Small,42.2673,-71.875702,1009.0
+274,OTH,Southwest Oregon Regional,North Bend/Coos Bay,OR,West,Small,43.41709899902344,-124.24600219726562,17.0
+275,OTZ,Ralph Wien Memorial,Kotzebue,AK,West,Small,66.88469696,-162.598999,14.0
+276,OWB,Owensboro Daviess County Regional,Owensboro,KY,South,Small,37.74010086,-87.16680145,407.0
+277,PAE,Snohomish County,Everett,WA,West,Small,47.9063,-122.281998,606.0
+278,PAH,Barkley Regional,Paducah,KY,South,Small,37.06079864501953,-88.7738037109375,410.0
+279,PBG,Plattsburgh International,Plattsburgh,NY,Northeast,Small,44.650902,-73.468102,234.0
+280,PBI,Palm Beach International,West Palm Beach/Palm Beach,FL,South,Medium,,,
+281,PDX,Portland International,Portland,OR,West,Medium,45.588699,-122.598,31.0
+282,PGD,Punta Gorda Airport,Punta Gorda,FL,South,Small,26.9202,-81.990501,26.0
+283,PGV,Pitt Greenville,Greenville,NC,South,Small,35.635535,-77.384262,26.0
+284,PHF,Newport News/Williamsburg International,Newport News/Williamsburg,VA,South,Small,37.131901,-76.492996,42.0
+285,PHL,Philadelphia International,Philadelphia,PA,Northeast,Large,39.871899,-75.241096,36.0
+286,PHX,Phoenix Sky Harbor International,Phoenix,AZ,West,Large,33.435302,-112.005905,1135.0
+287,PIA,General Downing - Peoria International,Peoria,IL,Midwest,Small,40.663841,-89.692631,660.0
+288,PIB,Hattiesburg-Laurel Regional,Hattiesburg/Laurel,MS,South,Small,31.4671,-89.337097,298.0
+289,PIE,St Pete Clearwater International,St. Petersburg,FL,South,Small,27.9102,-82.687401,11.0
+290,PIH,Pocatello Regional,Pocatello,ID,West,Small,42.9098014831543,-112.59600067138672,4452.0
+291,PIR,Pierre Regional,Pierre,SD,Midwest,Small,44.38270187,-100.2860031,1744.0
+292,PIT,Pittsburgh International,Pittsburgh,PA,Northeast,Medium,40.491501,-80.232903,1203.0
+293,PLN,Pellston Regional Airport of Emmet County,Pellston,MI,Midwest,Small,45.57089996,-84.79669952,721.0
+294,PNS,Pensacola International,Pensacola,FL,South,Medium,30.472718,-87.186639,121.0
+295,PPG,Pago Pago International,Pago Pago,TT,Territories,Small,-14.331,-170.710007,32.0
+296,PRC,Prescott Regional Ernest A Love Field,Prescott,AZ,West,Small,34.653502,-112.419883,5045.0
+297,PSC,Tri Cities,Pasco/Kennewick/Richland,WA,West,Small,46.264702,-119.119003,410.0
+298,PSE,Mercedita,Ponce,PR,Territories,Small,18.008301,-66.563004,29.0
+299,PSG,Petersburg James A Johnson,Petersburg,AK,West,Small,56.80170059,-132.9450073,111.0
+300,PSM,Portsmouth International at Pease,Portsmouth,NH,Northeast,Small,43.0779,-70.823303,100.0
+301,PSP,Palm Springs International,Palm Springs,CA,West,Medium,33.8297,-116.507004,477.0
+302,PUB,Pueblo Memorial,Pueblo,CO,West,Small,38.289101,-104.497002,4726.0
+303,PUW,Pullman Moscow Regional,Pullman,WA,West,Small,46.741601,-117.11163,2556.0
+304,PVD,Rhode Island Tf Green International,Providence,RI,Northeast,Medium,41.725038,-71.425668,55.0
+305,PVU,Provo Municipal,Provo,UT,West,Small,40.218894,-111.722445,4497.0
+306,PWM,Portland International Jetport,Portland,ME,Northeast,Medium,43.646198,-70.309303,76.0
+307,RAP,Rapid City Regional,Rapid City,SD,Midwest,Small,44.0452995300293,-103.05699920654295,3204.0
+308,RDD,Redding Regional,Redding,CA,West,Small,40.50899887,-122.2929993,505.0
+309,RDM,Roberts Field,Bend/Redmond,OR,West,Small,44.254101,-121.150002,3080.0
+310,RDU,Raleigh-Durham International,Raleigh/Durham,NC,South,Medium,35.878659,-78.7873,435.0
+311,RFD,Chicago/Rockford International,Rockford,IL,Midwest,Small,42.1954,-89.097198,742.0
+312,RHI,Rhinelander/Oneida County,Rhinelander,WI,Midwest,Small,45.63119888305664,-89.46749877929688,1624.0
+313,RIC,Richmond International,Richmond,VA,South,Medium,37.505199,-77.319702,167.0
+314,RIW,Central Wyoming Regional,Riverton/Lander,WY,West,Small,43.064201,-108.459999,5525.0
+315,RKS,Southwest Wyoming Regional,Rock Springs,WY,West,Small,41.5942,-109.065001,6764.0
+316,RNO,Reno/Tahoe International,Reno,NV,West,Medium,39.4991,-119.767998,4415.0
+317,ROA,Roanoke Blacksburg Regional,Roanoke,VA,South,Small,37.3255,-79.975403,1175.0
+318,ROC,Frederick Douglass Grtr Rochester International,Rochester,NY,Northeast,Medium,43.1189,-77.672401,559.0
+319,ROW,Roswell Air Center,Roswell,NM,West,Small,33.301601,-104.530998,3671.0
+320,RST,Rochester International,Rochester,MN,Midwest,Small,43.908298,-92.5,1317.0
+321,RSW,Southwest Florida International,Fort Myers,FL,South,Medium,26.534685,-81.752816,30.0
+322,SAF,Santa Fe Municipal,Santa Fe,NM,West,Small,35.6171,-106.088997,6348.0
+323,SAN,San Diego International,San Diego,CA,West,Large,32.733601,-117.190002,17.0
+324,SAT,San Antonio International,San Antonio,TX,South,Medium,29.533701,-98.469803,809.0
+325,SAV,Savannah/Hilton Head International,Savannah,GA,South,Medium,32.126591,-81.19998,50.0
+326,SBA,Santa Barbara Municipal,Santa Barbara,CA,West,Small,34.426201,-119.839996,13.0
+327,SBN,South Bend International,South Bend,IN,Midwest,Small,41.708304,-86.316922,799.0
+328,SBP,San Luis County Regional,San Luis Obispo,CA,West,Small,35.2368011475,-120.641998291,212.0
+329,SCC,Deadhorse Airport,Deadhorse,AK,West,Small,70.19470215,-148.4649963,65.0
+330,SCE,University Park,State College,PA,Northeast,Small,40.849374,-77.84852,1239.0
+331,SCK,Stockton Metro,Stockton,CA,West,Small,37.893279,-121.238079,33.0
+332,SDF,Louisville Muhammad Ali International,Louisville,KY,South,Medium,38.1706,-85.735076,501.0
+333,SEA,Seattle/Tacoma International,Seattle,WA,West,Large,47.447943,-122.310276,433.0
+334,SFB,Orlando Sanford International,Sanford,FL,South,Small,28.774277,-81.234626,55.0
+335,SFO,San Francisco International,San Francisco,CA,West,Large,37.619806,-122.374821,13.0
+336,SGF,Springfield-Branson National,Springfield,MO,Midwest,Small,37.245047,-93.388596,1268.0
+337,SGU,St George Regional,St. George,UT,West,Small,37.036389,-113.510306,2941.0
+338,SHD,Shenandoah Valley Regional,Staunton,VA,South,Small,38.263802,-78.8964,1201.0
+339,SHR,Sheridan County,Sheridan,WY,West,Small,44.76919937133789,-106.9800033569336,4021.0
+340,SHV,Shreveport Regional,Shreveport,LA,South,Small,32.444747,-93.826741,258.0
+341,SIT,Sitka Rocky Gutierrez,Sitka,AK,West,Small,57.04710006713867,-135.36199951171875,21.0
+342,SJC,Norman Y. Mineta San Jose International,San Jose,CA,West,Medium,37.362452,-121.929188,62.0
+343,SJT,San Angelo Regional/Mathis Field,San Angelo,TX,South,Small,31.35770034790039,-100.49600219726562,1919.0
+344,SJU,Luis Munoz Marin International,San Juan,PR,Territories,Medium,18.4394,-66.001801,9.0
+345,SLC,Salt Lake City International,Salt Lake City,UT,West,Large,40.78886,-111.979866,4227.0
+346,SLN,Salina Regional,Salina,KS,Midwest,Small,38.79100036621094,-97.6521987915039,1288.0
+347,SMF,Sacramento International,Sacramento,CA,West,Medium,38.6954,-121.591003,27.0
+348,SMX,Santa Maria Public/Capt. G. Allan Hancock Field,Santa Maria,CA,West,Small,34.898899,-120.457001,261.0
+349,SNA,John Wayne Airport-Orange County,Santa Ana,CA,West,Medium,33.675063,-117.869281,56.0
+350,SPI,Abraham Lincoln Capital,Springfield,IL,Midwest,Small,39.844101,-89.677902,598.0
+351,SPN,Francisco C. Ada Saipan International,Saipan,TT,Territories,Small,15.119384,145.728848,215.0
+352,SPS,Sheppard AFB/Wichita Falls Municipal,Wichita Falls,TX,South,Small,33.9888,-98.491898,1019.0
+353,SRQ,Sarasota/Bradenton International,Sarasota/Bradenton,FL,South,Medium,27.394631,-82.554359,30.0
+354,STC,St. Cloud Regional,St. Cloud,MN,Midwest,Small,45.5466,-94.059898,1031.0
+355,STL,St Louis Lambert International,St. Louis,MO,Midwest,Medium,38.748697,-90.370003,618.0
+356,STS,Charles M. Schulz - Sonoma County,Santa Rosa,CA,West,Small,38.50899887,-122.8130035,128.0
+357,STT,Cyril E King,Charlotte Amalie,VI,Territories,Small,18.337243,-64.973349,23.0
+358,STX,Henry E. Rohlsen,Christiansted,VI,Territories,Small,17.701413,-64.802608,74.0
+359,SUN,Friedman Memorial,Sun Valley/Hailey/Ketchum,ID,West,Small,43.50439835,-114.2959976,5318.0
+360,SUX,Sioux Gateway Brig Gen Bud Day Field,Sioux City,IA,Midwest,Small,42.397605,-96.382237,1098.0
+361,SWF,New York Stewart International,Newburgh/Poughkeepsie,NY,Northeast,Small,41.50421,-74.108901,491.0
+362,SWO,Stillwater Regional,Stillwater,OK,South,Small,36.162132,-97.085581,1000.0
+363,SYR,Syracuse Hancock International,Syracuse,NY,Northeast,Medium,43.11119842529297,-76.1063003540039,421.0
+364,TBN,Waynesville-St. Robert Regional Forney Field,Fort Leonard Wood,MO,Midwest,Small,37.7416,-92.140701,1159.0
+365,TLH,Tallahassee International,Tallahassee,FL,South,Small,30.401209,-84.35433,81.0
+366,TOL,Eugene F Kranz Toledo Express,Toledo,OH,Midwest,Small,41.5868,-83.8078,683.0
+367,TPA,Tampa International,Tampa,FL,South,Large,27.9755,-82.533203,26.0
+368,TRI,Tri Cities,Bristol/Johnson City/Kingsport,TN,South,Small,36.475201,-82.407401,1519.0
+369,TTN,Trenton Mercer,Trenton,NJ,Northeast,Small,40.276699,-74.813499,213.0
+370,TUL,Tulsa International,Tulsa,OK,South,Medium,36.197084,-95.886225,677.0
+371,TUS,Tucson International,Tucson,AZ,West,Medium,32.115004,-110.938053,2643.0
+372,TVC,Cherry Capital,Traverse City,MI,Midwest,Small,44.741402,-85.582199,624.0
+373,TWF,Joslin Field - Magic Valley Regional,Twin Falls,ID,West,Small,42.4818,-114.487999,4154.0
+374,TXK,Texarkana Regional-Webb Field,Texarkana,AR,South,Small,33.453701,-93.990997,390.0
+375,TYR,Tyler Pounds Regional,Tyler,TX,South,Small,32.35409927368164,-95.40239715576172,544.0
+376,TYS,McGhee Tyson,Knoxville,TN,South,Medium,35.811001,-83.994003,981.0
+377,UIN,Quincy Regional-Baldwin Field,Quincy,IL,Midwest,Small,39.942699,-91.194603,768.0
+378,USA,Concord Padgett Regional,Concord,NC,South,Small,35.387798,-80.709099,705.0
+379,UST,Northeast Florida Regional,St. Augustine,FL,South,Small,29.9592,-81.339798,10.0
+380,VCT,Victoria Regional,Victoria,TX,South,Small,28.85260009765625,-96.9185028076172,115.0
+381,VEL,Vernal Regional,Vernal,UT,West,Small,40.436214,-109.511661,5278.0
+382,VLD,Valdosta Regional,Valdosta,GA,South,Small,30.78249931335449,-83.27670288085938,203.0
+383,VPS,Eglin AFB Destin Fort Walton Beach,Valparaiso,FL,South,Small,30.481315,-86.515839,87.0
+384,WRG,Wrangell Airport,Wrangell,AK,West,Small,56.48429871,-132.3699951,49.0
+385,WYS,Yellowstone,West Yellowstone,MT,West,Small,44.6884,-111.117996,6649.0
+386,XNA,Northwest Arkansas National,Fayetteville,AR,South,Medium,36.281898,-94.306801,1287.0
+387,XWA,Williston Basin International,Williston,ND,Midwest,Small,48.260863,-103.75116,2344.0
+388,YAK,Yakutat Airport,Yakutat,AK,West,Small,59.508717,-139.660435,33.0
+389,YKM,Yakima Air Terminal/McAllister Field,Yakima,WA,West,Small,46.56819916,-120.5439987,1099.0
+390,YNG,Youngstown-Warren Regional,Youngstown/Warren,OH,Midwest,Small,41.26070023,-80.67910004,1192.0
+391,YUM,Yuma MCAS/Yuma International,Yuma,AZ,West,Small,32.650938,-114.609375,213.0

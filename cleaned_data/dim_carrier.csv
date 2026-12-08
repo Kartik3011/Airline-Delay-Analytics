@@ -1,0 +1,22 @@
+carrier_key,carrier_code,carrier_name,carrier_type,first_reported,last_reported
+1,9E,Endeavor Air,Regional,2013-08-01,2023-08-01
+2,AA,American Airlines,Legacy,2013-08-01,2023-08-01
+3,AS,Alaska Airlines,Legacy,2013-08-01,2023-08-01
+4,B6,JetBlue Airways,Low-Cost,2013-08-01,2023-08-01
+5,DL,Delta Air Lines,Legacy,2013-08-01,2023-08-01
+6,EV,ExpressJet Airlines,Regional,2013-08-01,2020-09-01
+7,F9,Frontier Airlines,Ultra-Low-Cost,2013-08-01,2023-08-01
+8,FL,AirTran Airways,Low-Cost,2013-08-01,2014-12-01
+9,G4,Allegiant Air,Ultra-Low-Cost,2018-01-01,2023-08-01
+10,HA,Hawaiian Airlines,Legacy,2013-08-01,2023-08-01
+11,MQ,Envoy Air,Regional,2013-08-01,2023-08-01
+12,NK,Spirit Air Lines,Ultra-Low-Cost,2015-01-01,2023-08-01
+13,OH,PSA Airlines,Regional,2018-01-01,2023-08-01
+14,OO,SkyWest Airlines,Regional,2013-08-01,2023-08-01
+15,QX,Horizon Air,Regional,2021-01-01,2022-12-01
+16,UA,United Air Lines,Legacy,2013-08-01,2023-08-01
+17,US,US Airways,Legacy,2013-08-01,2015-06-01
+18,VX,Virgin America,Low-Cost,2013-08-01,2018-03-01
+19,WN,Southwest Airlines,Low-Cost,2013-08-01,2023-08-01
+20,YV,Mesa Airlines,Regional,2013-08-01,2022-12-01
+21,YX,Republic Airline,Regional,2018-01-01,2023-08-01
